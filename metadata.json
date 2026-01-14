@@ -1,0 +1,7 @@
+{
+  "name": "Payckout Admin",
+  "description": "A high-end, elegant administrative dashboard for Payckout marketplace, featuring a modern UI with deep orange/red accents.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
